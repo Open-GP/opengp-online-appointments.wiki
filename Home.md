@@ -1,1 +1,1 @@
-Welcome to the opengp-online-appointments wiki!
+[[images/survey-user-journey.png]]
